@@ -21,7 +21,5 @@ Computer Science student at **Loyola University Chicago** (B.S., expected May 20
 - **[icalendar](https://github.com/PyCalendar/icalendar)**, the Python iCalendar library:
   - Added `ical_value` to `vInline` ([#2109](https://github.com/PyCalendar/icalendar/pull/2109)) ![](https://img.shields.io/github/pulls/detail/state/PyCalendar/icalendar/2109)
   - Added `ical_value` to `vDDDLists` ([#2196](https://github.com/PyCalendar/icalendar/pull/2196)) ![](https://img.shields.io/github/pulls/detail/state/PyCalendar/icalendar/2196)
-- **[AnyPS5](https://github.com/boykopovar/AnyPS5)**, which ports PS5 executables to Windows and Linux:
-  - Implemented `Color::colorSpaceAndComponents` in libSceNKWebKit ([#23548](https://github.com/boykopovar/AnyPS5/pull/23548)) ![](https://img.shields.io/github/pulls/detail/state/boykopovar/AnyPS5/23548)
 
 [See all my merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADahshan228+-user%3ADahshan228&type=pullrequests)
