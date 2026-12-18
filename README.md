@@ -6,6 +6,7 @@ Computer Science student at **Loyola University Chicago** (B.S., expected May 20
 - **Looking for:** software engineering or data internships and entry-level roles
 - **I work in:** Python, C#, Rust, C, SQL, JavaScript, Scala
 - **Speak:** English and Arabic
+- **Discord:** [dahshan228](https://discord.com/users/447794625755742219)
 - **Reach me on** [LinkedIn](https://www.linkedin.com/in/ali-eldahshan)
 
 #### Projects
