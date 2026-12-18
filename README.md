@@ -10,7 +10,7 @@ Computer Science student at **Loyola University Chicago** (B.S., expected May 20
 
 #### Projects
 
-- **[Silkbound](https://github.com/Dahshan228/silkbound)** (C#): co-op for Hollow Knight: Silksong. Two to four players share one save and one world, from the opening to the credits, with crossplay between Steam and PC Game Pass and a launcher that installs and updates it. ![downloads](https://img.shields.io/github/downloads/Dahshan228/silkbound/total?label=downloads)
+- **[Silkbound](https://github.com/Dahshan228/silkbound)** (C#): co-op for Hollow Knight: Silksong. Two to four players share one save and one world, from the opening to the credits, with crossplay between Steam and PC Game Pass and a launcher that installs and updates it ([Website](https://dahshan228.github.io/silkbound/)). ![downloads](https://img.shields.io/github/downloads/Dahshan228/silkbound/total?label=downloads)
 - **[Share the Crown](https://github.com/Dahshan228/share-the-crown)** (C#): online co-op for Thronefall, with crossplay between Steam and PC Game Pass. ![downloads](https://img.shields.io/github/downloads/Dahshan228/share-the-crown/total?label=downloads)
 - **[Sound Projector](https://github.com/Dahshan228/Sound-Projector)** (Rust): a Windows soundboard that plays into Discord and in-game voice chat, with hotkeys, a queue and song snippets. ![downloads](https://img.shields.io/github/downloads/Dahshan228/Sound-Projector/total?label=downloads)
 - **[FTMO Trading Bot](https://github.com/Dahshan228/FTMO-TradingBot)** (Python): a multi-strategy trading bot for FTMO prop accounts, combining LightGBM equity signals with BTC and forex trend following. Backtested on 2015 to 2025. ![stars](https://img.shields.io/github/stars/Dahshan228/FTMO-TradingBot)
